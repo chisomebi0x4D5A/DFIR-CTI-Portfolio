@@ -53,7 +53,9 @@ _PRIVATE-LOCAL/
 *.cmd
 *.iso
 
+
 # Obsidian local state
+.obsidian/
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .trash/
