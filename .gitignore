@@ -61,3 +61,8 @@ _PRIVATE-LOCAL/
 .trash/
 .DS_Store
 Thumbs.db
+
+
+
+/00-Portfolio-Management/*
+!/00-Portfolio-Management/Portfolio-Overview.md
